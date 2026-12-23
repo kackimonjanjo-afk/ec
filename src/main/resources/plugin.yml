@@ -1,0 +1,8 @@
+name: RyzeKits
+version: '1.0'
+main: de.ryze.RyzeKits
+api-version: '1.21'
+commands:
+  kit: { description: Kits, usage: "/kit", aliases: [kits] }
+permissions:
+  ryze.kits.admin: { default: op }
